@@ -10,7 +10,7 @@ title: Open positions
  
 ## PhD students and postdocs
 
-For information on PhD and postdoc positions in our group please contact Athina Tzovara: athina.tzovara@unibe.ch, including your CV.
+At the moment we do not have open PhD or postdoc positions. 
 
 ## Master theses
 * [Identifying biomarkers of insomnia drug action](#identifying-biomarkers-of-insomnia-drug-action)
